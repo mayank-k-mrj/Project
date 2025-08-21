@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+    font-family: "Montserrat", sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background-image: url("bg1.jpg");
+    background-size: cover;
+}
+.main_body{
+    width: 24vw;
+    height: 36vw;
+    background-color: rgb(25, 25, 25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1vw;
+    border-radius: 10px;
+    border: 2px solid rgb(55, 55, 55);
+    box-shadow: 0px 0px 5px rgb(65, 65, 65);
+}
+.display{
+    margin: 1.2vw;
+    padding: 1vw;
+    width: 21vw;
+    height: 5vw;
+    background-color: rgb(150, 150, 150);
+    border-radius: 8px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: 2vw;
+    color: white;
+    overflow: hidden;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    text-align: center;
+}
+.buttons div{
+    margin: 0.35vw;
+    position: 0.2vw;
+    width: 4.7vw;
+    height: 4.7vw;
+    background-color: rgb(98, 98, 98);
+    align-content: center;
+    border-radius: 50vw;
+    font-size: 2vw;
+    transition: all 0.05s ease-in-out;
+}
+.buttons .bt20{
+    background-color: rgb(255, 128, 0);
+}
+.buttons .bt2, .bt3, .bt4, .bt8, .bt12, .bt16{
+    color: rgb(255, 128, 0);
+}
+.buttons .bt1{
+    background-color: rgb(255, 128, 0);
+}
+.buttons div:active{
+    transform: scale(0.9);
+}
