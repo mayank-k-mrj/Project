@@ -56,7 +56,6 @@ document.addEventListener("keydown", function (e) {
         display.textContent = '';
     }
     else if (key.toLowerCase() === "s") {
-        display.textContent = '';
         switch_sym();
     }
 });
@@ -90,7 +89,6 @@ function handleinput(val) {
         display.textContent += "**(1/3)";
     }
     else if(val === "Sch"){
-        display.textContent = '';
     }
     else {
         display.textContent = "Error";
